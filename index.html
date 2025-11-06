@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>もみ徳｜今日の疲れ、今日のうちに。｜木田 出勤（曜日固定）</title>
+  <meta name="description" content="福岡のリラクゼーション『もみ徳』。60分3,500円〜。予約は公式アプリから。木田の出勤は【日・月・水・金】で固定（店舗全体の営業日ではありません）。"/>
+  <meta name="theme-color" content="#5A463B"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;800;900&family=Shippori+Mincho:wght@500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ["Noto Sans JP","system-ui","sans-serif"], serif: ["Shippori Mincho","serif"] },
+          colors: {
+            'momi-ink':'#2B2725','momi-brown':'#5A463B','momi-gold':'#E2B46D','momi-beige':'#F6F1EB','momi-ivory':'#FBF9F6'
+          },
+          boxShadow:{ soft:'0 10px 40px rgba(0,0,0,.08)' },
+          backgroundImage:{ paper:'radial-gradient(40% 60% at 30% 20%, rgba(226,180,109,.18), transparent 60%), radial-gradient(30% 50% at 80% 10%, rgba(90,70,59,.10), transparent 70%)' }
+        }
+      }
+    }
+  </script>
+  <style>
+    .text-balance { text-wrap: balance; }
+    .grid-auto { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  </style>
+</head>
+<body class="bg-momi-ivory text-momi-ink leading-relaxed antialiased">
+
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 border-b border-momi-brown/10 bg-white/80 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="h-16 flex items-center gap-4">
+        <a href="#top" class="flex items-center gap-3 group">
+          <img src="./momitokulogp.png" alt="もみ徳ロゴ" class="h-8 w-auto object-contain">
+          <span class="font-extrabold tracking-tight">もみ徳</span>
+        </a>
+        <nav class="ml-auto hidden md:flex items-center gap-6 text-sm">
+          <a href="#reason" class="hover:text-momi-brown">選ばれる理由</a>
+          <a href="#sowell" class="hover:text-momi-brown">Sowell特典</a>
+          <a href="#pricing" class="hover:text-momi-brown">料金</a>
+          <a href="#schedule" class="hover:text-momi-brown">出勤（曜日固定）</a>
+          <a href="#faq" class="hover:text-momi-brown">FAQ</a>
+        </nav>
+        <div class="md:hidden ml-auto">
+          <button id="menuBtn" class="h-10 w-10 grid place-items-center rounded-xl bg-momi-brown text-white" aria-label="メニュー">≡</button>
+        </div>
+      </div>
+    </div>
+    <div id="mobileMenu" class="md:hidden hidden border-t border-momi-brown/10 bg-white">
+      <div class="max-w-6xl mx-auto px-4 py-4 grid gap-2 text-sm">
+        <a href="#reason" class="py-2">選ばれる理由</a>
+        <a href="#sowell" class="py-2">Sowell特典</a>
+        <a href="#pricing" class="py-2">料金</a>
+        <a href="#schedule" class="py-2">出勤（曜日固定）</a>
+        <a href="#faq" class="py-2">FAQ</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- NOTICE -->
+  <div class="bg-momi-brown/5 border-y border-momi-brown/15">
+    <div class="max-w-6xl mx-auto px-4 py-3 text-sm flex items-center gap-3">
+      <span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-momi-brown text-white text-xs" aria-hidden="true">ℹ︎</span>
+      <span class="font-medium">ご予約は<strong class="text-momi-brown">公式アプリ</strong>からお願いします。ここは<strong>木田の出勤（曜日固定）</strong>のご案内です。<br><span class="hidden md:inline ml-2"><br>詳しいメニューや予約は<strong>公式アプリ</strong>から確認でき、<strong>アプリ利用でポイントも貯まります。</strong></span><span class="hidden md:inline">※店舗全体の営業日ではありません。</span></span>
+      <div class="ml-auto hidden sm:flex gap-2">
+        <a href="https://play.google.com/store/apps/details?id=com.momitoku.salon&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-momi-brown text-white font-bold">Google Play →</a>
+        <a href="https://apps.apple.com/jp/app/%E3%82%82%E3%81%BF%E5%BE%B3-%E5%85%AC%E5%BC%8F-%E5%85%A8%E8%BA%AB%E3%82%82%E3%81%BF%E3%81%BB%E3%81%90%E3%81%97%E3%82%84%E8%B6%B3%E3%81%A4%E3%81%BC-%E3%83%95%E3%83%83%E3%83%88%E3%82%B1%E3%82%A2/id1532379940" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-momi-gold text-momi-ink font-bold">App Store →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section id="top" class="relative">
+    <div class="max-w-6xl mx-auto px-4 py-14 md:py-20">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="inline-flex items-center gap-2 text-xs md:text-sm px-3 py-1 rounded-full bg-white text-momi-brown border border-momi-brown/20">出勤：日・月・水・金 ／ 60分 3,500円〜</p>
+          <h1 class="mt-5 text-4xl md:text-6xl font-black tracking-tight text-balance font-serif">やさしさで、芯からほどける。</h1>
+          <p class="mt-4 md:text-lg text-momi-ink/80">手軽さと満足感にこだわったリラクゼーション。指名で“優しい整体 <span class="font-semibold">Sowell</span>”を追加して、もみほぐし＋整体にアップグレード。</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="https://play.google.com/store/apps/details?id=com.momitoku.salon&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="inline-flex h-12 px-6 rounded-xl items-center justify-center font-bold bg-momi-brown text-white shadow-soft hover:opacity-90">Androidで予約</a>
+            <a href="https://apps.apple.com/jp/app/%E3%82%82%E3%81%BF%E5%BE%B3-%E5%85%AC%E5%BC%8F-%E5%85%A8%E8%BA%AB%E3%82%82%E3%81%BF%E3%81%BB%E3%81%90%E3%81%97%E3%82%84%E8%B6%B3%E3%81%A4%E3%81%BC-%E3%83%95%E3%83%83%E3%83%88%E3%82%B1%E3%82%A2/id1532379940" target="_blank" rel="noopener noreferrer" class="inline-flex h-12 px-6 rounded-xl items-center justify-center font-bold bg-momi-gold text-momi-ink shadow-soft hover:opacity-90">iOSで予約</a>
+            <a href="#reason" class="inline-flex h-12 px-6 rounded-xl items-center justify-center font-bold bg-white border border-momi-brown/20">詳しく見る</a>
+          </div>
+        </div>
+        <div class="relative">
+          <div class="aspect-[4/5] rounded-[2rem] overflow-hidden shadow-soft bg-paper">
+            <img src="./image.png" alt="施術イメージ" class="w-full h-full object-cover mix-blend-multiply"/>
+          </div>
+          <div class="absolute -bottom-5 -left-5 bg-white shadow-soft rounded-2xl px-4 py-3 border border-momi-brown/10">
+            <p class="text-sm"><span class="font-bold text-momi-brown">￥3,500</span> / 60分・基本もみほぐし</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REASONS -->
+  <section id="reason" class="py-16 bg-momi-ivory">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown text-center font-serif">もみ徳が選ばれる理由</h2>
+      <p class="mt-3 text-center text-momi-ink/80">“通いやすさ”を、とことん。</p>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-7 rounded-2xl shadow-soft border border-momi-brown/10">
+          <h3 class="text-xl font-bold text-momi-brown">1. 通いやすい価格</h3>
+          <p class="mt-2">毎日でも無理なく通える <span class="font-bold">60分 3,500円〜</span>。継続しやすい価格設定です。</p>
+        </div>
+        <div class="bg-white p-7 rounded-2xl shadow-soft border border-momi-brown/10 ring-2 ring-momi-gold">
+          
+          <h3 class="text-xl font-bold text-momi-brown">2. 通いやすい場所</h3>
+          <p class="mt-2">もみ徳は福岡県内と大分に店舗があり、赤坂駅・姪浜駅からはいずれも徒歩3分。生活導線に寄り添った“通いやすい”立地です。</p>
+        </div>
+        <div class="bg-white p-7 rounded-2xl shadow-soft border border-momi-brown/10">
+          <h3 class="text-xl font-bold text-momi-brown">3. 創業15年の安心感</h3>
+          <p class="mt-2">福岡で長く愛されてきた創業15年の経験と信頼。初めての方でも安心して任せられる技術と温かさがあります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOWELL HIGHLIGHT (text only) -->
+  <section id="sowell" class="py-20 bg-momi-beige">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="bg-white p-8 rounded-2xl shadow-soft border border-momi-brown/10">
+        <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown font-serif">指名で “優しい整体 Sowell” を追加</h2>
+        <p class="mt-3 text-momi-ink/80">指名料（<span class="font-bold">+300円〜</span>）で、いつもの施術が <strong>Sowell整体</strong> 付きにアップグレード。バキバキしない、やさしく深部に届く整体です。</p>
+        <p class="mt-5 inline-block bg-momi-ivory px-4 py-2 rounded-full font-bold text-momi-brown border border-momi-brown/10">最もお得：<span class="text-momi-gold">もみほぐし＋Sowell</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown text-center font-serif">料金プラン</h2>
+      <p class="mt-3 text-center text-momi-ink/80">明瞭会計。今日は“ちょうどいい”を選ぶだけ。</p>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-7 rounded-2xl shadow-soft border border-momi-brown/10 flex flex-col">
+          <h3 class="text-lg font-bold text-momi-brown">基本コース</h3>
+          <div class="mt-2 text-3xl font-black text-momi-brown">3,500<span class="text-base font-bold">円</span></div>
+          <p class="mt-2 text-sm text-momi-ink/70">もみほぐし 60分</p>
+          <div class="mt-4 text-sm text-momi-ink/70">延長20分ごと +1,100円（最大120分）</div>
+        </div>
+        <div class="bg-white p-7 rounded-2xl shadow-soft border border-momi-brown/10 ring-2 ring-momi-gold flex flex-col">
+          <p class="mb-2 inline-flex items-center gap-2 text-xs font-bold px-3 py-1 rounded-full bg-momi-gold/90 text-momi-ink">おすすめ</p>
+          <h3 class="text-lg font-bold text-momi-brown">足つぼセット</h3>
+          <div class="mt-2 text-3xl font-black text-momi-brown">4,000<span class="text-base font-bold">円〜</span></div>
+          <p class="mt-2 text-sm text-momi-ink/70">足つぼ＋もみほぐし 60分〜</p>
+        </div>
+        <div class="bg-white p-7 rounded-2xl shadow-soft border border-momi-brown/10 flex flex-col">
+          <h3 class="text-lg font-bold text-momi-brown">指名（Sowell追加）</h3>
+          <div class="mt-2 text-3xl font-black text-momi-brown">+300<span class="text-base font-bold">円〜</span></div>
+          <p class="mt-2 text-sm text-momi-ink/70">全コースに“Sowell整体”を追加</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section class="py-16 bg-momi-beige">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown text-center font-serif">ご利用の流れ</h2>
+      <div class="mt-10 grid md:grid-cols-3 gap-6">
+        <div class="bg-white border border-momi-brown/10 rounded-2xl p-6">
+          <p class="text-4xl">①</p>
+          <h3 class="mt-2 font-bold text-momi-brown">コースを選択</h3>
+          <p class="mt-2 text-sm text-momi-ink/80">基本／足つぼセット／指名（Sowell追加）から選びます。</p>
+        </div>
+        <div class="bg-white border border-momi-brown/10 rounded-2xl p-6">
+          <p class="text-4xl">②</p>
+          <h3 class="mt-2 font-bold text-momi-brown">店舗と日時を指定</h3>
+          <p class="mt-2 text-sm text-momi-ink/80">赤坂（日・月・水）／姪浜（金）。<span class="font-semibold">曜日固定の出勤</span> に合わせて。</p>
+        </div>
+        <div class="bg-white border border-momi-brown/10 rounded-2xl p-6">
+          <p class="text-4xl">③</p>
+          <h3 class="mt-2 font-bold text-momi-brown">ご来店・お支払い</h3>
+          <p class="mt-2 text-sm text-momi-ink/80">アプリ登録がお済みだとスムーズです。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE (7 columns fixed) -->
+  <section id="schedule" class="py-20">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown text-center font-serif">出勤（曜日固定）</h2>
+      <p class="mt-3 text-center text-momi-ink/80">木田の出勤は <strong>日・月・水・金</strong> 固定です。<span class="text-sm text-momi-ink/60">（<span class="font-semibold">日・月・水＝赤坂駅店／金＝姪浜店</span>）※ 店舗全体の営業日ではありません。</span></p>
+
+      <div class="mt-10 bg-white rounded-2xl shadow-soft border border-momi-brown/10 p-6">
+        <div class="grid grid-cols-7 gap-3 text-center">
+          <div class="p-4 rounded-xl bg-momi-brown text-white">
+            <p class="text-xs opacity-90">日</p>
+            <p class="mt-1 text-lg font-bold">13:00-21:00</p>
+            <p class="mt-1 text-[11px] opacity-90">受付</p>
+          </div>
+          <div class="p-4 rounded-xl bg-momi-brown text-white">
+            <p class="text-xs opacity-90">月</p>
+            <p class="mt-1 text-lg font-bold">10:00-18:00</p>
+            <p class="mt-1 text-[11px] opacity-90">受付</p>
+          </div>
+          <div class="p-4 rounded-xl bg-momi-ivory border border-momi-brown/15">
+            <p class="text-xs opacity-70">火</p>
+            <p class="mt-1 text-lg font-bold opacity-40">—</p>
+            <p class="mt-1 text-[11px] opacity-40">—</p>
+          </div>
+          <div class="p-4 rounded-xl bg-momi-brown text-white">
+            <p class="text-xs opacity-90">水</p>
+            <p class="mt-1 text-lg font-bold">10:00-18:00</p>
+            <p class="mt-1 text-[11px] opacity-90">受付</p>
+          </div>
+          <div class="p-4 rounded-xl bg-momi-ivory border border-momi-brown/15">
+            <p class="text-xs opacity-70">木</p>
+            <p class="mt-1 text-lg font-bold opacity-40">—</p>
+            <p class="mt-1 text-[11px] opacity-40">—</p>
+          </div>
+          <div class="p-4 rounded-xl bg-momi-gold text-momi-ink">
+            <p class="text-xs opacity-90">金</p>
+            <p class="mt-1 text-lg font-bold">13:00-22:00</p>
+            <p class="mt-1 text-[11px] opacity-90">受付</p>
+          </div>
+          <div class="p-4 rounded-xl bg-momi-ivory border border-momi-brown/15">
+            <p class="text-xs opacity-70">土</p>
+            <p class="mt-1 text-lg font-bold opacity-40">—</p>
+            <p class="mt-1 text-[11px] opacity-40">—</p>
+          </div>
+        </div>
+        <!-- legend -->
+        <div class="mt-4 flex items-center justify-center gap-4 text-xs">
+          <span class="inline-flex items-center gap-2"><span class="w-3 h-3 rounded bg-momi-brown inline-block"></span>赤坂駅店（日・月・水）</span>
+          <span class="inline-flex items-center gap-2"><span class="w-3 h-3 rounded bg-momi-gold inline-block"></span>姪浜店（金）</span>
+        </div>
+        <p class="mt-3 text-xs text-center text-momi-ink/60">出勤は固定曜日です。祝日や臨時変更はSNSでお知らせします。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACCESS (赤坂・姪浜) -->
+  <section id="access" class="py-20 bg-momi-ivory">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown text-center font-serif">アクセス</h2>
+      <p class="mt-3 text-center text-momi-ink/70">赤坂駅店・姪浜店の位置はこちらです。</p>
+
+      <div class="mt-12 grid md:grid-cols-2 gap-10">
+        <!-- 赤坂駅店 -->
+        <div class="bg-white p-6 rounded-2xl shadow-soft border-2 border-momi-brown/40"">
+          <h3 class="text-xl font-bold text-momi-brown mb-2">赤坂駅店（徒歩3分）</h3>
+          <p class="text-sm text-momi-ink/70 mb-3">出勤：<span class="font-semibold">日・月・水</span></p>
+          <div class="flex gap-2 mb-3 text-sm">
+            <a href="https://momitoku.main.jp/tenjinwest.html" target="_blank" class="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-white border border-momi-brown/30 text-momi-brown font-bold hover:bg-momi-brown/5">赤坂駅店 公式HP</a>
+            <a href="https://maps.app.goo.gl/RVv98X5Bhjn6Q7zB9" target="_blank" class="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-white border border-momi-brown/30 text-momi-brown font-bold hover:bg-momi-brown/5">Googleマップ</a>
+          </div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51530.89335098373!2d130.3514!3d33.5869!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35419189c0e78f0d%3A0x5e14bcbb157ccd44!2z44CSODEwLTAwMjEg56aP5bKh55yM56aP5bKh5biC5YyX5Yy66KW_5Lqs!5e0!3m2!1sja!2sjp!4v1700000000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+
+        <!-- 姪浜店 -->
+        <div class="bg-white p-6 rounded-2xl shadow-soft border-2 border-momi-gold/60"">
+          <h3 class="text-xl font-bold text-momi-brown mb-2">姪浜店（徒歩3分）</h3>
+          <p class="text-sm text-momi-ink/70 mb-3">出勤：<span class="font-semibold">金のみ</span></p>
+          <div class="flex gap-2 mb-3 text-sm">
+            <a href="https://momitoku.main.jp/meinohama/index.html" target="_blank" class="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-white border border-momi-brown/30 text-momi-brown font-bold hover:bg-momi-brown/5">姪浜店 公式HP</a>
+            <a href="https://maps.app.goo.gl/KZy9qSQfJbM4Aq2M6" target="_blank" class="inline-flex items-center justify-center px-3 py-2 rounded-xl bg-white border border-momi-brown/30 text-momi-brown font-bold hover:bg-momi-brown/5">Googleマップ</a>
+          </div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51484.50278032252!2d130.300!3d33.580!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x354191fbac404fb7%3A0x79fb0f6f3da6cedc!2z44CSODEwLTAwMzMg56aP5bKh55yM56aP5bKh5biC5bGx5Yy65LiK5bGx!5e0!3m2!1sja!2sjp!4v1700000000001" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- FAQ -->
+  <section id="faq" class="py-16 bg-momi-beige">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown text-center font-serif">よくあるご質問</h2>
+      <div class="mt-8 space-y-4">
+        <details class="group border border-momi-brown/10 rounded-2xl p-5 bg-white">
+          <summary class="font-bold cursor-pointer list-none flex items-center justify-between">強めも対応できますか？<span class="transition group-open:rotate-45">＋</span></summary>
+          <p class="mt-3 text-momi-ink/80">お好みに合わせて調整できます。強め・やさしめ、どちらもご遠慮なくお伝えください。</p>
+        </details>
+        <details class="group border border-momi-brown/10 rounded-2xl p-5 bg-white">
+          <summary class="font-bold cursor-pointer list-none flex items-center justify-between">Sowell整体は痛くない？<span class="transition group-open:rotate-45">＋</span></summary>
+          <p class="mt-3 text-momi-ink/80">バキバキしない優しい整体です。リラックスが苦手な方にもおすすめです。</p>
+        </details>
+        <details class="group border border-momi-brown/10 rounded-2xl p-5 bg-white">
+          <summary class="font-bold cursor-pointer list-none flex items-center justify-between">支払い方法は？<span class="transition group-open:rotate-45">＋</span></summary>
+          <p class="mt-3 text-momi-ink/80">支払方法は<strong>店舗によって異なる場合があります</strong>。最新の情報は各店舗の<strong>公式HP</strong>からご確認ください。<br>なお、<strong>現金でのお支払いのほうが割引・ポイント面でお得な場合があります。</strong></p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section id="cta" class="py-20 bg-gradient-to-b from-momi-brown to-black text-white text-center">
+    <div class="max-w-4xl mx-auto px-4">
+      <h2 class="text-4xl md:text-5xl font-black tracking-tight font-serif">今すぐ予約して、体をリセットする</h2>
+      <p class="mt-4 md:text-lg text-white/90">“今日の疲れを、今日のうちに”。指名でSowell追加が一番お得です。</p>
+      <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+        <a href="https://play.google.com/store/apps/details?id=com.momitoku.salon&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="inline-flex h-12 px-6 rounded-xl items-center justify-center font-bold bg-momi-gold text-momi-ink shadow-soft hover:opacity-90">Androidで予約</a>
+        <a href="https://apps.apple.com/jp/app/%E3%82%82%E3%81%BF%E5%BE%B3-%E5%85%AC%E5%BC%8F-%E5%85%A8%E8%BA%AB%E3%82%82%E3%81%BF%E3%81%BB%E3%81%90%E3%81%97%E3%82%84%E8%B6%B3%E3%81%A4%E3%81%BC-%E3%83%95%E3%83%83%E3%83%88%E3%82%B1%E3%82%A2/id1532379940" target="_blank" rel="noopener noreferrer" class="inline-flex h-12 px-6 rounded-xl items-center justify-center font-bold bg-white text-momi-brown shadow-soft hover:opacity-90">iOSで予約</a>
+        <a href="#pricing" class="inline-flex h-12 px-6 rounded-xl items-center justify-center font-bold bg-white/10 hover:bg-white/20">料金を確認</a>
+      </div>
+      <p class="mt-4 text-xs text-white/70">※ 当日予約はアプリ／お電話にて。web予約は仮予約のため、受付後に確定します。</p>
+      <div class="mt-6 flex items-center justify-center gap-3">
+        <a href="https://apps.apple.com/jp/app/%E3%82%82%E3%81%BF%E5%BE%B3-%E5%85%AC%E5%BC%8F-%E5%85%A8%E8%BA%AB%E3%82%82%E3%81%BF%E3%81%BB%E3%81%90%E3%81%97%E3%82%84%E8%B6%B3%E3%81%A4%E3%81%BC-%E3%83%95%E3%83%83%E3%83%88%E3%82%B1%E3%82%A2/id1532379940" target="_blank" rel="noopener noreferrer" class="inline-block"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/ja-jp?size=250x83" alt="Download on the App Store" class="h-12" loading="lazy" decoding="async"/></a>
+        <a href="https://play.google.com/store/apps/details?id=com.momitoku.salon&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="inline-block"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/ja_badge_web_generic.png" alt="Get it on Google Play" class="h-12" loading="lazy" decoding="async"/></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-black text-neutral-400">
+    <div class="max-w-6xl mx-auto px-4 py-10 grid md:grid-cols-2 gap-6">
+      <div>
+        <p class="font-black text-white">もみ徳</p>
+        <p class="mt-2 text-sm">福岡のリラクゼーション。やさしさで、芯からほどける。</p>
+      </div>
+      <div class="text-sm md:text-right">
+        <p>このページは<strong>木田の出勤（曜日固定）</strong>のご案内です。</p>
+        <p class="mt-1">お問い合わせ：<span class="underline">（電話番号／公式LINE）</span></p>
+      </div>
+    </div>
+    <div class="border-t border-white/10">
+      <div class="max-w-6xl mx-auto px-4 py-6 text-xs text-center">© 2025 もみ徳. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom CTA (mobile) -->
+  <div class="fixed bottom-4 inset-x-4 sm:hidden z-50">
+    <div class="bg-white shadow-soft rounded-2xl p-2 flex items-center gap-2 border">
+      <span class="text-sm font-bold text-momi-brown">60分 3,500円〜</span>
+      <a href="https://play.google.com/store/apps/details?id=com.momitoku.salon&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="ml-auto inline-flex h-10 px-3 rounded-xl items-center justify-center font-bold bg-momi-brown text-white">Android</a>
+      <a href="https://apps.apple.com/jp/app/%E3%82%82%E3%81%BF%E5%BE%B3-%E5%85%AC%E5%BC%8F-%E5%85%A8%E8%BA%AB%E3%82%82%E3%81%BF%E3%81%BB%E3%81%90%E3%81%97%E3%82%84%E8%B6%B3%E3%81%A4%E3%81%BC-%E3%83%95%E3%83%83%E3%83%88%E3%82%B1%E3%82%A2/id1532379940" target="_blank" rel="noopener noreferrer" class="inline-flex h-10 px-3 rounded-xl items-center justify-center font-bold bg-momi-gold text-momi-ink">iOS</a>
+    </div>
+  </div>
+
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click', () => menu.classList.toggle('hidden'));
+  </script>
+</body>
+</html>

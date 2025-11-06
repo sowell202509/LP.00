@@ -191,50 +191,101 @@
       <h2 class="text-3xl md:text-4xl font-black tracking-tight text-momi-brown text-center font-serif">出勤（曜日固定）</h2>
       <p class="mt-3 text-center text-momi-ink/80">木田の出勤は <strong>日・月・水・金</strong> 固定です。<span class="text-sm text-momi-ink/60">（<span class="font-semibold">日・月・水＝赤坂駅店／金＝姪浜店</span>）※ 店舗全体の営業日ではありません。</span></p>
 
-      <div class="mt-10 bg-white rounded-2xl shadow-soft border border-momi-brown/10 p-6">
-        <div class="grid grid-cols-7 gap-3 text-center">
+      <div class="mt-10 bg-white rounded-2xl shadow-soft border border-momi-brown/10 p-4 md:p-6">
+        
+        <!-- MOBILE: 横スクロールの大きめカード（視認性重視） -->
+        <div class="md:hidden">
+          <div class="flex gap-3 overflow-x-auto snap-x snap-mandatory pb-2">
+            <!-- 日 -->
+            <div class="min-w-[110px] snap-start p-4 rounded-2xl bg-momi-brown text-white text-center shadow-soft">
+              <p class="text-[13px] md:text-sm opacity-95 font-semibold tracking-wide">日</p>
+              <p class="mt-1 text-2xl font-extrabold leading-tight">13:00<br><span class="text-base font-bold">- 21:00</span></p>
+              <p class="mt-1 text-[11px] opacity-95">受付</p>
+            </div>
+            <!-- 月 -->
+            <div class="min-w-[110px] snap-start p-4 rounded-2xl bg-momi-brown text-white text-center shadow-soft">
+              <p class="text-[13px] md:text-sm opacity-95 font-semibold tracking-wide">月</p>
+              <p class="mt-1 text-2xl font-extrabold leading-tight">10:00<br><span class="text-base font-bold">- 18:00</span></p>
+              <p class="mt-1 text-[11px] opacity-95">受付</p>
+            </div>
+            <!-- 火（休） -->
+            <div class="min-w-[110px] snap-start p-4 rounded-2xl bg-momi-ivory text-momi-ink text-center border border-momi-brown/15">
+              <p class="text-[13px] md:text-sm opacity-70 font-semibold tracking-wide">火</p>
+              <p class="mt-1 text-xl font-extrabold leading-tight opacity-40">—</p>
+              <p class="mt-1 text-[11px] opacity-40">—</p>
+            </div>
+            <!-- 水 -->
+            <div class="min-w-[110px] snap-start p-4 rounded-2xl bg-momi-brown text-white text-center shadow-soft">
+              <p class="text-[13px] md:text-sm opacity-95 font-semibold tracking-wide">水</p>
+              <p class="mt-1 text-2xl font-extrabold leading-tight">10:00<br><span class="text-base font-bold">- 18:00</span></p>
+              <p class="mt-1 text-[11px] opacity-95">受付</p>
+            </div>
+            <!-- 木（休） -->
+            <div class="min-w-[110px] snap-start p-4 rounded-2xl bg-momi-ivory text-momi-ink text-center border border-momi-brown/15">
+              <p class="text-[13px] md:text-sm opacity-70 font-semibold tracking-wide">木</p>
+              <p class="mt-1 text-xl font-extrabold leading-tight opacity-40">—</p>
+              <p class="mt-1 text-[11px] opacity-40">—</p>
+            </div>
+            <!-- 金（姪浜：ゴールド） -->
+            <div class="min-w-[110px] snap-start p-4 rounded-2xl bg-momi-gold text-momi-ink text-center shadow-soft">
+              <p class="text-[13px] md:text-sm opacity-95 font-semibold tracking-wide">金</p>
+              <p class="mt-1 text-2xl font-extrabold leading-tight">13:00<br><span class="text-base font-bold">- 22:00</span></p>
+              <p class="mt-1 text-[11px] opacity-95">受付</p>
+            </div>
+            <!-- 土（休） -->
+            <div class="min-w-[110px] snap-start p-4 rounded-2xl bg-momi-ivory text-momi-ink text-center border border-momi-brown/15">
+              <p class="text-[13px] md:text-sm opacity-70 font-semibold tracking-wide">土</p>
+              <p class="mt-1 text-xl font-extrabold leading-tight opacity-40">—</p>
+              <p class="mt-1 text-[11px] opacity-40">—</p>
+            </div>
+          </div>
+          <!-- legend (mobile) -->
+          <div class="mt-3 flex items-center justify-center gap-4 text-xs">
+            <span class="inline-flex items-center gap-2"><span class="w-3 h-3 rounded bg-momi-brown inline-block"></span>赤坂駅店</span>
+            <span class="inline-flex items-center gap-2"><span class="w-3 h-3 rounded bg-momi-gold inline-block"></span>姪浜店</span>
+          </div>
+        </div>
+
+        <!-- DESKTOP: 7列の週間グリッド -->
+        <div class="hidden md:grid grid-cols-7 gap-2 text-center">
           <div class="p-4 rounded-xl bg-momi-brown text-white">
             <p class="text-xs opacity-90">日</p>
-            <p class="mt-1 text-lg font-bold">13:00-21:00</p>
-            <p class="mt-1 text-[11px] opacity-90">受付</p>
+            <p class="mt-1 leading-tight text-[17px] md:text-lg font-extrabold tracking-tight tabular-nums font-mono">13:00-21:00</p>
+            <p class="mt-1 text-[12px] opacity-95">受付</p>
           </div>
           <div class="p-4 rounded-xl bg-momi-brown text-white">
             <p class="text-xs opacity-90">月</p>
-            <p class="mt-1 text-lg font-bold">10:00-18:00</p>
-            <p class="mt-1 text-[11px] opacity-90">受付</p>
+            <p class="mt-1 leading-tight text-[17px] md:text-lg font-extrabold tracking-tight tabular-nums font-mono">10:00-18:00</p>
+            <p class="mt-1 text-[12px] opacity-95">受付</p>
           </div>
-          <div class="p-4 rounded-xl bg-momi-ivory border border-momi-brown/15">
+          <div class="p-4 rounded-xl bg-momi-ivory border-2 border-momi-brown/20 text-momi-ink/50">
             <p class="text-xs opacity-70">火</p>
             <p class="mt-1 text-lg font-bold opacity-40">—</p>
             <p class="mt-1 text-[11px] opacity-40">—</p>
           </div>
           <div class="p-4 rounded-xl bg-momi-brown text-white">
             <p class="text-xs opacity-90">水</p>
-            <p class="mt-1 text-lg font-bold">10:00-18:00</p>
-            <p class="mt-1 text-[11px] opacity-90">受付</p>
+            <p class="mt-1 leading-tight text-[17px] md:text-lg font-extrabold tracking-tight tabular-nums font-mono">10:00-18:00</p>
+            <p class="mt-1 text-[12px] opacity-95">受付</p>
           </div>
-          <div class="p-4 rounded-xl bg-momi-ivory border border-momi-brown/15">
+          <div class="p-4 rounded-xl bg-momi-ivory border-2 border-momi-brown/20 text-momi-ink/50">
             <p class="text-xs opacity-70">木</p>
             <p class="mt-1 text-lg font-bold opacity-40">—</p>
             <p class="mt-1 text-[11px] opacity-40">—</p>
           </div>
-          <div class="p-4 rounded-xl bg-momi-gold text-momi-ink">
+          <div class="p-4 rounded-xl bg-momi-gold text-momi-ink ring-1 ring-momi-gold/40">
             <p class="text-xs opacity-90">金</p>
-            <p class="mt-1 text-lg font-bold">13:00-22:00</p>
-            <p class="mt-1 text-[11px] opacity-90">受付</p>
+            <p class="mt-1 leading-tight text-[17px] md:text-lg font-extrabold tracking-tight tabular-nums font-mono">13:00-22:00</p>
+            <p class="mt-1 text-[12px] opacity-95">受付</p>
           </div>
-          <div class="p-4 rounded-xl bg-momi-ivory border border-momi-brown/15">
+          <div class="p-4 rounded-xl bg-momi-ivory border-2 border-momi-brown/20 text-momi-ink/50">
             <p class="text-xs opacity-70">土</p>
             <p class="mt-1 text-lg font-bold opacity-40">—</p>
             <p class="mt-1 text-[11px] opacity-40">—</p>
           </div>
         </div>
-        <!-- legend -->
-        <div class="mt-4 flex items-center justify-center gap-4 text-xs">
-          <span class="inline-flex items-center gap-2"><span class="w-3 h-3 rounded bg-momi-brown inline-block"></span>赤坂駅店（日・月・水）</span>
-          <span class="inline-flex items-center gap-2"><span class="w-3 h-3 rounded bg-momi-gold inline-block"></span>姪浜店（金）</span>
-        </div>
-        <p class="mt-3 text-xs text-center text-momi-ink/60">出勤は固定曜日です。祝日や臨時変更はSNSでお知らせします。</p>
+
+        <p class="mt-4 text-xs text-center text-momi-ink/60">出勤は固定曜日です。祝日や臨時変更はSNSでお知らせします。</p>
       </div>
     </div>
   </section>
@@ -247,7 +298,7 @@
 
       <div class="mt-12 grid md:grid-cols-2 gap-10">
         <!-- 赤坂駅店 -->
-        <div class="bg-white p-6 rounded-2xl shadow-soft border-2 border-momi-brown/40"">
+        <div class="bg-white p-6 rounded-2xl shadow-soft border-2 border-momi-brown/40">
           <h3 class="text-xl font-bold text-momi-brown mb-2">赤坂駅店（徒歩3分）</h3>
           <p class="text-sm text-momi-ink/70 mb-3">出勤：<span class="font-semibold">日・月・水</span></p>
           <div class="flex gap-2 mb-3 text-sm">
@@ -258,7 +309,7 @@
         </div>
 
         <!-- 姪浜店 -->
-        <div class="bg-white p-6 rounded-2xl shadow-soft border-2 border-momi-gold/60"">
+        <div class="bg-white p-6 rounded-2xl shadow-soft border-2 border-momi-gold/60">
           <h3 class="text-xl font-bold text-momi-brown mb-2">姪浜店（徒歩3分）</h3>
           <p class="text-sm text-momi-ink/70 mb-3">出勤：<span class="font-semibold">金のみ</span></p>
           <div class="flex gap-2 mb-3 text-sm">
